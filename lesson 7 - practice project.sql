@@ -1,11 +1,5 @@
 -- Lesson 7 - Practice Project: Patient Diagnosis Report
 /*
-
-
-
-
-*/
-/*
 use learning_sql;
 
 -- 1- Write a query to create a patients table with the fields such as date, patient id, patient name, age, weight, gender, location, phone number, disease, doctor name, and doctor id.
